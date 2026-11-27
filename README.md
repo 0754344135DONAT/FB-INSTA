@@ -1,4 +1,4 @@
-# FB-INSTA
+# FACEBOOK-INSTA
 Facebook And Instagram Hacking Tool
 
 
@@ -57,7 +57,6 @@ chmod +x *
 python INSTA-FB7.py
 
  Tool Installation successful
-
 ```
 
 
